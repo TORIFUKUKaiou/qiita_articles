@@ -5,7 +5,7 @@ tags:
   - Qiita夏祭り2020_Qiita
   - Qiita夏祭り2020_パソナテック
 private: false
-updated_at: '2026-12-04T07:03:49+09:00'
+updated_at: '2026-12-04T09:03:52+09:00'
 id: 1edb3e961acf002478fd
 organization_url_name: fukuokaex
 slide: false
@@ -43,7 +43,6 @@ agreed_posting_campaign_term: false
 |No|title|created_at|LGTM|
 |---|---|---|---:|
 |1|[コーディング未経験が"Elixir"を学んでみる](https://qiita.com/giasupe/items/771c9c7bd8fa9f3a726d)<br>@giasupe|2026-12-02|3|
-|2|[プロキシ環境でElixirのMixとHexを使う：HTTPS_PROXY・mix hex.config・HEX_CACERTS_PATHの設定まとめ](https://qiita.com/leolinflaship/items/b50b515cc9106143b3d1)<br>@leolinflaship|2026-12-01|0|
 
 
 # 直近1ヶ月
@@ -67,8 +66,8 @@ agreed_posting_campaign_term: false
 |16|[【毎日自動更新】Java開発者のためのAzure入門(2021/4/6–2021/5/9) LGTMランキング！](https://qiita.com/torifukukaiou/items/9cfefb20ec347514576b)<br>@torifukukaiou|2026-12-03|7|
 |17|[【毎日自動更新】データに関する記事を書こう！ LGTMランキング！](https://qiita.com/torifukukaiou/items/b10fa94764aaaa2c6db1)<br>@torifukukaiou|2026-12-03|7|
 |18|[AtomVM でブレッドボードから「パ・パ・パ」と歌わせてみた — PWM 音声回路を學ぶ](https://qiita.com/mnishiguchi/items/fa300a537d549511ef20)<br>@mnishiguchi|2026-11-21|7|
-|19|[【毎日自動更新】アルゴリズム強化月間 - 楽しいアルゴリズムの世界を紹介しよう - LGTMランキング！](https://qiita.com/torifukukaiou/items/8593958b584f07fab756)<br>@torifukukaiou|2026-12-03|6|
-|20|[【毎日自動更新】remote.it を使って○○に接続してみた！ LGTMランキング！](https://qiita.com/torifukukaiou/items/f284b5be23bc6f1a4e5e)<br>@torifukukaiou|2026-12-03|6|
+|19|[【毎日自動更新】アルゴリズム強化月間 - 楽しいアルゴリズムの世界を紹介しよう - LGTMランキング！](https://qiita.com/torifukukaiou/items/8593958b584f07fab756)<br>@torifukukaiou|2026-12-04|6|
+|20|[【毎日自動更新】remote.it を使って○○に接続してみた！ LGTMランキング！](https://qiita.com/torifukukaiou/items/f284b5be23bc6f1a4e5e)<br>@torifukukaiou|2026-12-04|6|
 
 
 # 全期間 :confetti_ball::military_medal::confetti_ball:
