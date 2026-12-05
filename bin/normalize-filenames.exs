@@ -1,6 +1,5 @@
 Mix.install([
-  {:req, "~> 0.5.6"},
-  {:timex, "~> 3.7"},
+  {:req, "~> 0.7"},
   {:yaml_front_matter, "~> 1.0"},
   {:zarex, "~> 1.0"}
 ])
@@ -30,10 +29,11 @@ defmodule NormalizeFilename do
   defp do_normalize(nil, _title, filename), do: filename
 
   defp do_normalize(id, title, _filename) do
+    # Keep the local (JST) date: DateTime.from_iso8601/1 would shift it to UTC.
     created_at =
       Qiita.get_created_at(id)
-      |> Timex.parse!("{ISO:Extended}")
-      |> Timex.format!("%Y%m%d", :strftime)
+      |> NaiveDateTime.from_iso8601!()
+      |> Calendar.strftime("%Y%m%d")
 
     normalized_title = normalized_title(title)
 
