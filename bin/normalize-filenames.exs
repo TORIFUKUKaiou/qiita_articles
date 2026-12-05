@@ -1,8 +1,5 @@
-Mix.install([
-  {:req, "~> 0.7"},
-  {:yaml_front_matter, "~> 1.0"},
-  {:zarex, "~> 1.0"}
-])
+# Run from the repository root: mix run bin/normalize-filenames.exs
+# Dependencies are declared in mix.exs.
 
 defmodule Qiita do
   @token System.fetch_env!("QIITA_TOKEN")
