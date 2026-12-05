@@ -25,11 +25,11 @@ jobs:
         with:
           node-version: "24"
       - uses: flatt-security/setup-takumi-guard-npm@v1
-      - name: Install qiita-cli
-        run: npm install -g @qiita/qiita-cli@latest
+      - name: Install dependencies
+        run: npm ci
         shell: bash
       - name: Pull articles
-        run: qiita pull --force
+        run: npx qiita pull --force
         env:
           QIITA_TOKEN: ${{ secrets.QIITA_TOKEN }}
         shell: bash
