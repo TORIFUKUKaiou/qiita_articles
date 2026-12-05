@@ -34,7 +34,8 @@ Code > Codespaces > create a codespace on main
 ## .mdファイルのリネーム
 
 ```
-QIITA_TOKEN="your token" elixir bin/normalize-filenames.exs
+mix deps.get
+QIITA_TOKEN="your token" mix run bin/normalize-filenames.exs
 ```
 
 # ローカルPCで

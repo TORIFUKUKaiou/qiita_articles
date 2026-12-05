@@ -25,8 +25,11 @@ jobs:
         with:
           otp-version: "29.1.3"
           elixir-version: "1.20.5"
+      - name: Install dependencies
+        run: mix deps.get --check-locked
+        shell: bash
       - name: Rename articles
-        run: elixir bin/normalize-filenames.exs
+        run: mix run bin/normalize-filenames.exs
         env:
           QIITA_TOKEN: ${{ secrets.QIITA_TOKEN }}
         shell: bash
