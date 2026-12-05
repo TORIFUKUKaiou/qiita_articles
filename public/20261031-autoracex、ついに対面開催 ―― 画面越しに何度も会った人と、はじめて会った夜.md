@@ -7,7 +7,7 @@ tags:
   - autoracex
   - 飯塚
 private: false
-updated_at: '2026-11-15T23:50:41+09:00'
+updated_at: '2026-12-05T15:14:44+09:00'
 id: 7f1468c5b566aa23a330
 organization_url_name: fukuokaex
 slide: false
@@ -72,8 +72,10 @@ Elixir の話を聞いた人たちが集まれば、それはもう autoracex �
 その時間、私は福岡市内で教鞭をとっていました。
 学生さんたちの前で講義をしていました。闘魂を込めて。
 
-そして講義を終え、銭安へ。
+そして講義を終え、[銭安](https://chikuski.jp/gourmet/zeniyasu/)へ。
 autoracex 対面開催だけ参加しました。
+
+https://chikuski.jp/gourmet/zeniyasu/
 
 本会に出ていない主催者が、本会のあとの会を主催する。
 これもまた autoracex です。
@@ -95,7 +97,7 @@ Zoom などのオンライン勉強会では、何度も何度も顔をあわせ
 会った瞬間にわかりました。
 「あ、リアルは初対面だ」と。
 
-本人もそう言っていたので、間違いありません。
+本人もそうおっしゃっていたので、間違いありません。
 
 画面越しに何度も会っている。声も知っている。顔も知っている。どんなことをやっているかも知っている。
 なのに、はじめて会った。
@@ -123,7 +125,9 @@ https://chikuski.jp/gourmet/zeniyasu/
 
 銭安 で開催しました。
 
-このお店は、現役オートレーサーの花元初美選手の娘さんと娘婿さんが切り盛りされているお店です。
+このお店は、現役オートレーサーの[花元初美](https://autorace.jp/race_info/Profile/0818)選手の娘さんと娘婿さんが切り盛りされているお店です。
+
+https://autorace.jp/race_info/Profile/0818
 
 そして当日、初美さんご本人もいらっしゃいました。
 

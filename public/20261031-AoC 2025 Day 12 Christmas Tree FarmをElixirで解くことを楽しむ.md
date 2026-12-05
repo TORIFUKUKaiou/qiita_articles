@@ -7,7 +7,7 @@ tags:
   - 協議プログラミング
   - AdventCalendar2027
 private: false
-updated_at: '2026-11-15T23:49:03+09:00'
+updated_at: '2026-12-05T16:56:33+09:00'
 id: 8e94c759f5442bd493f5
 organization_url_name: fukuokaex
 slide: false
@@ -36,7 +36,17 @@ agreed_posting_campaign_term: false
 
 [Advent of Code 2025](https://adventofcode.com/2025) Day 12を解いてみます。  
 Part 1はGenerative AI(Codex, GPT-6.1 Sol 中)の力を使って解きました。
-Part 2は問題を解くことはありませんでした。
+Part 2は解く問題はありませんでした。
+
+:::note warn
+**Advent of Codeの公式は、生成AIで解くことをすすめていません**
+[About](https://adventofcode.com/2026/about)のFAQ「Should I use AI to solve Advent of Code puzzles?」への答えは「**No.**」です。
+自分の代わりに友達をジムに行かせて、自分が強くなれるでしょうか？　というたとえが添えられています。
+パズルは人間が解いて楽しめるように作られていて、AIで解けるかどうかは考慮されていない、とのことです。
+
+この記事のPart 1は、その方針に反して生成AIで解いています。お手本にはしないでください。
+2026年は、なるべく自分の手で解くことを楽しみます。
+:::
 
 昨年はDay 12までありました。
 
