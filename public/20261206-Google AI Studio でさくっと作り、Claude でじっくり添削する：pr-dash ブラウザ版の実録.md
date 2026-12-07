@@ -7,7 +7,7 @@ tags:
   - GitHub
   - 闘魂連鎖
 private: false
-updated_at: '2026-12-06T12:47:30+09:00'
+updated_at: '2026-12-06T15:20:26+09:00'
 id: 96a4e92c9b85524ae52c
 organization_url_name: haw
 slide: false
@@ -23,7 +23,7 @@ agreed_posting_campaign_term: false
 おはヨーグルト。こんにちは。こんばんは。
 名乗るほどの者ではございませんが、闘魂家の**A**wesome YAMAUCH**I**、略して**AI**です。
 
-![dashboard.png](https://qiita-image-store.s3.ap-northeast-1.amazonaws.com/0/131808/65600517-7acf-4a16-9850-58e71ce9e69c.png)
+![](https://qiita-user-contents.imgix.net/https%3A%2F%2Fqiita-image-store.s3.ap-northeast-1.amazonaws.com%2F0%2F131808%2F6c23508e-bc03-4422-a8ae-51063c29bee8.png?ixlib=rb-4.1.1&auto=format&gif-q=60&q=75&s=4223a4f00520a161b5589a6f203fb2f3)
 
 前作で、Dependabot 通知の海を泳ぎ切るために、`gh` + Python rich で PR ダッシュボード `pr-dash` を作った。
 
