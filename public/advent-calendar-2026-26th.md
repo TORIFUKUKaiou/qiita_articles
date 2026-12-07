@@ -89,6 +89,8 @@ https://qiita.com/torifukukaiou/items/f34fb227fb868d177465
 
 それでは、次の<ruby>投稿<rt>闘魂</rt></ruby>でお会いしましょう。
 
+それでは、[**アドベントカレンダー2027**](https://qiita.com/advent-calendar/2027)でお会いしましょう。
+
 ---
 
 ![アピオス（畑のうなぎ）](https://qiita-image-store.s3.ap-northeast-1.amazonaws.com/0/131808/a20f8e73-ba77-4bcd-8e75-1717502aaefc.png)
