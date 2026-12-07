@@ -7,8 +7,8 @@ tags:
   - 猪木
   - 闘魂連鎖
 private: true
-updated_at: null
-id: null
+updated_at: '2026-12-07T23:18:50+09:00'
+id: ca926fcbfa776ee53c8b
 organization_url_name: null
 slide: false
 ignorePublish: false
