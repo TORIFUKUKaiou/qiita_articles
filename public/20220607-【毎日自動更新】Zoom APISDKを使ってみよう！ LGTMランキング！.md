@@ -7,7 +7,7 @@ tags:
   - QiitaEngineerFesta_Zoom
   - QiitaEngineerFesta2022
 private: false
-updated_at: '2026-12-07T08:00:30+09:00'
+updated_at: '2026-12-08T08:00:31+09:00'
 id: 3b232899320ee2f1ceec
 organization_url_name: fukuokaex
 slide: false
@@ -48,7 +48,7 @@ https://qiita.com/official-events/86d8555146e1b14fef24
 |1|[突発的に会議を開催する「突然の会議ジェネレーター」を、ZoomとGoogleCalendarとSlackのAPIを使って作った](https://qiita.com/hareruya-maro/items/72757ec50dc26039e6fb)<br>@hareruya-maro|2022-06-06|2022-06-09|28|
 |2|[WEB会議の家族乱入事故を回避する仕組みをサクッと作る](https://qiita.com/hareruya-maro/items/af4516744ed8bfe42ab6)<br>@hareruya-maro|2022-06-11|2022-06-11|27|
 |3|[ZOOMの日本語音声を無料で英語に翻訳した字幕をつける。](https://qiita.com/shigeshigeshige/items/ffffd4ea9e29895c5135)<br>@shigeshigeshige|2022-06-01|2022-06-01|19|
-|4|[【Zoom】SDKを使って会議の参加時・退出時にポップアップを表示してみた](https://qiita.com/Aichi_Lover/items/119e1beb963b3bfe7287)<br>@Aichi_Lover|2022-06-22|2022-06-22|13|
+|4|[【Zoom】SDKを使って会議の参加時・退出時にポップアップを表示してみた](https://qiita.com/Aichi_Lover/items/119e1beb963b3bfe7287)<br>@Aichi_Lover|2022-06-22|2022-06-22|12|
 |5|[ 【Zoom Video SDK】初心者による導入メモ - iOS/SwiftUI編](https://qiita.com/yuppejp/items/a99ad6a8e2c4b0788868)<br>@yuppejp|2022-06-25|2022-06-25|8|
 |6|[Zoom Meeting SDKでなんちゃってボイスチェンジャー](https://qiita.com/wok/items/08c9505d5c3c95d8956d)<br>@wok|2022-07-14|2022-08-01|7|
 |7|[Zoom Meeting SDKとVosk browserでZoom会議のリアルタイム文字起こし](https://qiita.com/wok/items/e83c49c530354a7b8b42)<br>@wok|2022-07-16|2022-08-01|6|
@@ -56,11 +56,11 @@ https://qiita.com/official-events/86d8555146e1b14fef24
 |9|[Next.jsでZoom Video SDKとAPIを試してみる](https://qiita.com/mikan3rd/items/4bdbc318a11f612e2108)<br>@mikan3rd|2022-07-18|2022-07-18|5|
 |10|[pythonでZoom APIを触ってみた](https://qiita.com/shinkoma/items/1c3e68db47732543e400)<br>@shinkoma|2022-07-15|2022-07-15|5|
 |11|[【Zoom API】クラウド録画をPHPで一括ダウンロードする](https://qiita.com/KeiOTN/items/f9a858b1e0ae12c6c61e)<br>@KeiOTN|2022-06-22|2022-06-22|5|
-|12|[【毎日自動更新】Zoom API/SDKを使ってみよう！ LGTMランキング！](https://qiita.com/torifukukaiou/items/3b232899320ee2f1ceec)<br>@torifukukaiou|2022-06-07|2026-12-06|5|
-|13|[Zoom Video SDKを使用したロボットの遠隔監視システムを作ってみる。](https://qiita.com/takahiro19981013/items/0dfe46688d5d4e4fc0d5)<br>@takahiro19981013|2022-07-18|2022-12-22|4|
-|14|[Zoom Meeting SDKをつかって会議にアバターで参加する](https://qiita.com/wok/items/1bccd567e844ac4e8979)<br>@wok|2022-07-13|2022-08-01|4|
-|15|[Zoom Meeting SDKでアバターにいろいろしゃべらせる](https://qiita.com/wok/items/0450c8620f11a371bd8b)<br>@wok|2022-07-12|2022-08-01|4|
-|16|[【Zoom Meeting SDK】TouchDesignerによるZoomオペレーションシステム](https://qiita.com/isikic/items/967c67e14e0b69ee54b6)<br>@isikic|2022-07-10|2022-08-21|4|
+|12|[Zoom Video SDKを使用したロボットの遠隔監視システムを作ってみる。](https://qiita.com/takahiro19981013/items/0dfe46688d5d4e4fc0d5)<br>@takahiro19981013|2022-07-18|2022-12-22|4|
+|13|[Zoom Meeting SDKをつかって会議にアバターで参加する](https://qiita.com/wok/items/1bccd567e844ac4e8979)<br>@wok|2022-07-13|2022-08-01|4|
+|14|[Zoom Meeting SDKでアバターにいろいろしゃべらせる](https://qiita.com/wok/items/0450c8620f11a371bd8b)<br>@wok|2022-07-12|2022-08-01|4|
+|15|[【Zoom Meeting SDK】TouchDesignerによるZoomオペレーションシステム](https://qiita.com/isikic/items/967c67e14e0b69ee54b6)<br>@isikic|2022-07-10|2022-08-21|4|
+|16|[【毎日自動更新】Zoom API/SDKを使ってみよう！ LGTMランキング！](https://qiita.com/torifukukaiou/items/3b232899320ee2f1ceec)<br>@torifukukaiou|2022-06-07|2026-12-07|4|
 |17|[Zoom Meetingにアバターで参加するぞ。番外編](https://qiita.com/wok/items/4f51e1a72d735b75f73f)<br>@wok|2022-07-15|2022-08-01|3|
 |18|[ZoomAPI（Server-to-server OAuth）でミーティング作成の自動化](https://qiita.com/kieaiaarh/items/c604541b08ef19135025)<br>@kieaiaarh|2022-07-07|2022-08-04|3|
 |19|[【Zoom ISVパートナー】ZoomのAPIを使ってミーティングを作成して第三者に提供する](https://qiita.com/qtitk/items/1201fb995c8f9509174e)<br>@qtitk|2022-06-24|2022-06-24|3|
@@ -87,13 +87,13 @@ https://qiita.com/official-events/86d8555146e1b14fef24
 |3|@hareruya-maro|2|55|
 |4|@kieaiaarh|2|5|
 |5|@shigeshigeshige|1|19|
-|6|@Aichi_Lover|1|13|
+|6|@Aichi_Lover|1|12|
 |7|@KeiOTN|1|5|
 |8|@mikan3rd|1|5|
 |9|@shinkoma|1|5|
-|10|@torifukukaiou|1|5|
-|11|@isikic|1|4|
-|12|@takahiro19981013|1|4|
+|10|@isikic|1|4|
+|11|@takahiro19981013|1|4|
+|12|@torifukukaiou|1|4|
 |13|@qtitk|1|3|
 |14|@gurayasu|1|2|
 |15|@takoyakiwanko|1|2|
@@ -112,15 +112,15 @@ https://qiita.com/official-events/86d8555146e1b14fef24
 |1|@hareruya-maro|55|2|
 |2|@wok|30|6|
 |3|@shigeshigeshige|19|1|
-|4|@Aichi_Lover|13|1|
+|4|@Aichi_Lover|12|1|
 |5|@yuppejp|11|4|
 |6|@KeiOTN|5|1|
 |7|@kieaiaarh|5|2|
 |8|@mikan3rd|5|1|
 |9|@shinkoma|5|1|
-|10|@torifukukaiou|5|1|
-|11|@isikic|4|1|
-|12|@takahiro19981013|4|1|
+|10|@isikic|4|1|
+|11|@takahiro19981013|4|1|
+|12|@torifukukaiou|4|1|
 |13|@qtitk|3|1|
 |14|@gurayasu|2|1|
 |15|@takoyakiwanko|2|1|
@@ -136,13 +136,13 @@ https://qiita.com/official-events/86d8555146e1b14fef24
 # タグごとの記事数とLGTM数
 |No|tag|count|LGTM|
 |---|---|---:|---:|
-|1|[QiitaEngineerFesta_Zoom](https://qiita.com/tags/QiitaEngineerFesta_Zoom)|32|171|
-|2|[Zoom](https://qiita.com/tags/Zoom)|32|171|
-|3|[QiitaEngineerFesta2022](https://qiita.com/tags/QiitaEngineerFesta2022)|9|50|
+|1|[QiitaEngineerFesta_Zoom](https://qiita.com/tags/QiitaEngineerFesta_Zoom)|32|169|
+|2|[Zoom](https://qiita.com/tags/Zoom)|32|169|
+|3|[QiitaEngineerFesta2022](https://qiita.com/tags/QiitaEngineerFesta2022)|9|48|
 |4|[ZoomAPI](https://qiita.com/tags/ZoomAPI)|4|11|
 |5|[ZoomMeetingSDK](https://qiita.com/tags/ZoomMeetingSDK)|2|6|
 |6|[Rails](https://qiita.com/tags/Rails)|2|5|
-|7|[初心者](https://qiita.com/tags/初心者)|2|17|
+|7|[初心者](https://qiita.com/tags/初心者)|2|16|
 |8|[QiitaEngineerFesta_Claris](https://qiita.com/tags/QiitaEngineerFesta_Claris)|1|27|
 |9|[GoogleCalendarAPI](https://qiita.com/tags/GoogleCalendarAPI)|1|28|
 |10|[Vanilla.TS](https://qiita.com/tags/Vanilla.TS)|1|0|
@@ -152,7 +152,7 @@ https://qiita.com/official-events/86d8555146e1b14fef24
 |14|[UnrealEngine](https://qiita.com/tags/UnrealEngine)|1|4|
 |15|[Python](https://qiita.com/tags/Python)|1|5|
 |16|[pyzoom](https://qiita.com/tags/pyzoom)|1|5|
-|17|[AdventCalendar2022](https://qiita.com/tags/AdventCalendar2022)|1|5|
+|17|[AdventCalendar2022](https://qiita.com/tags/AdventCalendar2022)|1|4|
 |18|[FirebaseFunctions](https://qiita.com/tags/FirebaseFunctions)|1|28|
 |19|[JetpackCompose](https://qiita.com/tags/JetpackCompose)|1|0|
 |20|[Ruby](https://qiita.com/tags/Ruby)|1|2|
@@ -163,7 +163,7 @@ https://qiita.com/official-events/86d8555146e1b14fef24
 |25|[Svelte](https://qiita.com/tags/Svelte)|1|1|
 |26|[PDF](https://qiita.com/tags/PDF)|1|0|
 |27|[Swift](https://qiita.com/tags/Swift)|1|2|
-|28|[備忘録](https://qiita.com/tags/備忘録)|1|13|
+|28|[備忘録](https://qiita.com/tags/備忘録)|1|12|
 |29|[SwiftUI](https://qiita.com/tags/SwiftUI)|1|8|
 |30|[TouchDesigner](https://qiita.com/tags/TouchDesigner)|1|4|
 |31|[Node.js](https://qiita.com/tags/Node.js)|1|2|
@@ -177,7 +177,7 @@ https://qiita.com/official-events/86d8555146e1b14fef24
 |39|[Next.js](https://qiita.com/tags/Next.js)|1|5|
 |40|[バッチファイル](https://qiita.com/tags/バッチファイル)|1|2|
 |41|[Python3](https://qiita.com/tags/Python3)|1|0|
-|42|[Elixir](https://qiita.com/tags/Elixir)|1|5|
+|42|[Elixir](https://qiita.com/tags/Elixir)|1|4|
 |43|[Java](https://qiita.com/tags/Java)|1|19|
 |44|[SpeechToText](https://qiita.com/tags/SpeechToText)|1|19|
 |45|[ZoomVideoSDK](https://qiita.com/tags/ZoomVideoSDK)|1|5|
@@ -187,9 +187,9 @@ https://qiita.com/official-events/86d8555146e1b14fef24
 # タグごとのLGTM数と記事数
 |No|tag|LGTM|count|
 |---|---|---:|---:|
-|1|[QiitaEngineerFesta_Zoom](https://qiita.com/tags/QiitaEngineerFesta_Zoom)|171|32|
-|2|[Zoom](https://qiita.com/tags/Zoom)|171|32|
-|3|[QiitaEngineerFesta2022](https://qiita.com/tags/QiitaEngineerFesta2022)|50|9|
+|1|[QiitaEngineerFesta_Zoom](https://qiita.com/tags/QiitaEngineerFesta_Zoom)|169|32|
+|2|[Zoom](https://qiita.com/tags/Zoom)|169|32|
+|3|[QiitaEngineerFesta2022](https://qiita.com/tags/QiitaEngineerFesta2022)|48|9|
 |4|[GoogleCalendarAPI](https://qiita.com/tags/GoogleCalendarAPI)|28|1|
 |5|[FirebaseFunctions](https://qiita.com/tags/FirebaseFunctions)|28|1|
 |6|[slackbot](https://qiita.com/tags/slackbot)|28|1|
@@ -198,8 +198,8 @@ https://qiita.com/official-events/86d8555146e1b14fef24
 |9|[Azure](https://qiita.com/tags/Azure)|19|1|
 |10|[Java](https://qiita.com/tags/Java)|19|1|
 |11|[SpeechToText](https://qiita.com/tags/SpeechToText)|19|1|
-|12|[初心者](https://qiita.com/tags/初心者)|17|2|
-|13|[備忘録](https://qiita.com/tags/備忘録)|13|1|
+|12|[初心者](https://qiita.com/tags/初心者)|16|2|
+|13|[備忘録](https://qiita.com/tags/備忘録)|12|1|
 |14|[ZoomAPI](https://qiita.com/tags/ZoomAPI)|11|4|
 |15|[SwiftUI](https://qiita.com/tags/SwiftUI)|8|1|
 |16|[ZoomMeetingSDK](https://qiita.com/tags/ZoomMeetingSDK)|6|2|
@@ -207,13 +207,13 @@ https://qiita.com/official-events/86d8555146e1b14fef24
 |18|[Rails](https://qiita.com/tags/Rails)|5|2|
 |19|[Python](https://qiita.com/tags/Python)|5|1|
 |20|[pyzoom](https://qiita.com/tags/pyzoom)|5|1|
-|21|[AdventCalendar2022](https://qiita.com/tags/AdventCalendar2022)|5|1|
-|22|[PHP](https://qiita.com/tags/PHP)|5|1|
-|23|[Next.js](https://qiita.com/tags/Next.js)|5|1|
-|24|[Elixir](https://qiita.com/tags/Elixir)|5|1|
-|25|[ZoomVideoSDK](https://qiita.com/tags/ZoomVideoSDK)|5|1|
-|26|[UnrealEngine](https://qiita.com/tags/UnrealEngine)|4|1|
-|27|[TouchDesigner](https://qiita.com/tags/TouchDesigner)|4|1|
+|21|[PHP](https://qiita.com/tags/PHP)|5|1|
+|22|[Next.js](https://qiita.com/tags/Next.js)|5|1|
+|23|[ZoomVideoSDK](https://qiita.com/tags/ZoomVideoSDK)|5|1|
+|24|[UnrealEngine](https://qiita.com/tags/UnrealEngine)|4|1|
+|25|[AdventCalendar2022](https://qiita.com/tags/AdventCalendar2022)|4|1|
+|26|[TouchDesigner](https://qiita.com/tags/TouchDesigner)|4|1|
+|27|[Elixir](https://qiita.com/tags/Elixir)|4|1|
 |28|[CTO](https://qiita.com/tags/CTO)|3|1|
 |29|[バヅクリ](https://qiita.com/tags/バヅクリ)|3|1|
 |30|[ISVパートナー](https://qiita.com/tags/ISVパートナー)|3|1|
