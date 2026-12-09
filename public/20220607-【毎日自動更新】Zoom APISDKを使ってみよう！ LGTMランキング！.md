@@ -7,7 +7,7 @@ tags:
   - QiitaEngineerFesta_Zoom
   - QiitaEngineerFesta2022
 private: false
-updated_at: '2026-12-08T08:00:31+09:00'
+updated_at: '2026-12-09T08:00:32+09:00'
 id: 3b232899320ee2f1ceec
 organization_url_name: fukuokaex
 slide: false
@@ -60,7 +60,7 @@ https://qiita.com/official-events/86d8555146e1b14fef24
 |13|[Zoom Meeting SDKをつかって会議にアバターで参加する](https://qiita.com/wok/items/1bccd567e844ac4e8979)<br>@wok|2022-07-13|2022-08-01|4|
 |14|[Zoom Meeting SDKでアバターにいろいろしゃべらせる](https://qiita.com/wok/items/0450c8620f11a371bd8b)<br>@wok|2022-07-12|2022-08-01|4|
 |15|[【Zoom Meeting SDK】TouchDesignerによるZoomオペレーションシステム](https://qiita.com/isikic/items/967c67e14e0b69ee54b6)<br>@isikic|2022-07-10|2022-08-21|4|
-|16|[【毎日自動更新】Zoom API/SDKを使ってみよう！ LGTMランキング！](https://qiita.com/torifukukaiou/items/3b232899320ee2f1ceec)<br>@torifukukaiou|2022-06-07|2026-12-07|4|
+|16|[【毎日自動更新】Zoom API/SDKを使ってみよう！ LGTMランキング！](https://qiita.com/torifukukaiou/items/3b232899320ee2f1ceec)<br>@torifukukaiou|2022-06-07|2026-12-08|4|
 |17|[Zoom Meetingにアバターで参加するぞ。番外編](https://qiita.com/wok/items/4f51e1a72d735b75f73f)<br>@wok|2022-07-15|2022-08-01|3|
 |18|[ZoomAPI（Server-to-server OAuth）でミーティング作成の自動化](https://qiita.com/kieaiaarh/items/c604541b08ef19135025)<br>@kieaiaarh|2022-07-07|2022-08-04|3|
 |19|[【Zoom ISVパートナー】ZoomのAPIを使ってミーティングを作成して第三者に提供する](https://qiita.com/qtitk/items/1201fb995c8f9509174e)<br>@qtitk|2022-06-24|2022-06-24|3|
