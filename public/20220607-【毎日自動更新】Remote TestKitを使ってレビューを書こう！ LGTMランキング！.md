@@ -7,7 +7,7 @@ tags:
   - QiitaEngineerFesta_NTTレゾナント
   - QiitaEngineerFesta2022
 private: false
-updated_at: '2026-12-10T08:00:26+09:00'
+updated_at: '2026-12-11T08:00:26+09:00'
 id: b4abf0735dad68e0cc11
 organization_url_name: fukuokaex
 slide: false
@@ -53,7 +53,7 @@ https://qiita.com/official-events/f0e8b25feb05af6326b3
 |6|[風変わりなデバイスでも表示崩れが起きてないか確認したい→Remote TestKitが便利そう](https://qiita.com/kskwtnk/items/890f8e3607d704ab0275)<br>@kskwtnk|2022-07-18|2022-07-18|4|
 |7|[Remote TestKitで複数機種のテスト自動化やってみた](https://qiita.com/ak2ie/items/543549e825a60b417132)<br>@ak2ie|2022-07-10|2022-07-10|2|
 |8|[AndroidやiOSの各機種・バージョンで検証したい人におすすめのRemote TestKit 〜HTMLメール作成の救世主〜](https://qiita.com/H40831/items/45921752267eb0288560)<br>@H40831|2022-06-28|2022-07-03|2|
-|9|[【毎日自動更新】Remote TestKitを使ってレビューを書こう！ LGTMランキング！](https://qiita.com/torifukukaiou/items/b4abf0735dad68e0cc11)<br>@torifukukaiou|2022-06-07|2026-12-09|2|
+|9|[【毎日自動更新】Remote TestKitを使ってレビューを書こう！ LGTMランキング！](https://qiita.com/torifukukaiou/items/b4abf0735dad68e0cc11)<br>@torifukukaiou|2022-06-07|2026-12-10|2|
 |10|[バグ検証におすすめ。クラウド上のスマホを借りれるサービスの感想。【RemoteTestKit】](https://qiita.com/ZozonTeq/items/c16c63d458c6fb795c26)<br>@ZozonTeq|2022-07-01|2022-07-05|1|
 
 
