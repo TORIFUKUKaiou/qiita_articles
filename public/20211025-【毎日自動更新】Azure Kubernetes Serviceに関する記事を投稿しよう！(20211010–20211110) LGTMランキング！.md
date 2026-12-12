@@ -8,7 +8,7 @@ tags:
   - Nerves
   - QiitaAzure
 private: false
-updated_at: '2026-12-11T09:05:03+09:00'
+updated_at: '2026-12-12T09:05:03+09:00'
 id: 2db585bf7dbe39ed6f5d
 organization_url_name: fukuokaex
 slide: false
@@ -55,7 +55,7 @@ https://qiita.com/official-events/8bc3780a142f8ee8effa
 |18|[M5Stack Core 2で始めるAzure IoT Hub入門（その４）](https://qiita.com/hatsune_/items/3ebcba2384f6e302fafd)<br>@hatsune_|2021-10-10|2021-10-10|2|
 |19|[AnsibleでAKS（Azure Kubernete Service）を操作する](https://qiita.com/ussvgr/items/8fa04fc88afbef08d6d7)<br>@ussvgr|2021-10-31|2021-10-31|1|
 |20|[Azur IoT Edgeインストールと設定の公式構成ツール](https://qiita.com/motoJinC25/items/ee84a9173e03766b60c7)<br>@motoJinC25|2021-10-26|2021-10-26|1|
-|21|[【毎日自動更新】Azure Kubernetes Serviceに関する記事を投稿しよう！(2021/10/10–2021/11/10) LGTMランキング！](https://qiita.com/torifukukaiou/items/2db585bf7dbe39ed6f5d)<br>@torifukukaiou|2021-10-25|2026-12-10|1|
+|21|[【毎日自動更新】Azure Kubernetes Serviceに関する記事を投稿しよう！(2021/10/10–2021/11/10) LGTMランキング！](https://qiita.com/torifukukaiou/items/2db585bf7dbe39ed6f5d)<br>@torifukukaiou|2021-10-25|2026-12-11|1|
 |22|[M5Stack Core 2で始めるAzure IoT Hub入門（その３）](https://qiita.com/hatsune_/items/20e983d25835dd145a1b)<br>@hatsune_|2021-10-10|2021-10-10|1|
 |23|[Bicep でカスタマイズした AKS をデプロイする](https://qiita.com/08thse/items/84ae0a7e79f619971d28)<br>@08thse|2021-11-02|2021-11-02|0|
 |24|[azure-key-vault-controllerのhelmチャートのバージョンアップ備忘録](https://qiita.com/smallpalace/items/be72dc47e28be0573131)<br>@smallpalace|2021-10-30|2021-12-15|0|

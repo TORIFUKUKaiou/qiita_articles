@@ -7,7 +7,7 @@ tags:
   - QiitaEngineerFesta_Azure
   - QiitaEngineerFesta2022
 private: false
-updated_at: '2026-12-11T08:00:09+09:00'
+updated_at: '2026-12-12T08:00:11+09:00'
 id: 7194a4352af5ba780e03
 organization_url_name: fukuokaex
 slide: false
@@ -55,7 +55,7 @@ https://qiita.com/official-events/602a6d1bb63c59538170
 |8|[【part2】Cloud Skill Challenge を題材に Azure Machine Learning × Azure DevOpsで MLOpsの扉を開いた - 分類モデル](https://qiita.com/ryoma-nagata/items/e647d7189cb1ae6b7f5d)<br>@ryoma-nagata|2022-07-08|2022-07-13|4|
 |9|[[Microsoft Build 2022 最新情報] Azure Machine Learningの新しい機能、Responsible AI Dashboardを試してみる](https://qiita.com/kawamoto_liner/items/adddc6aed3ea4826ed9e)<br>@kawamoto_liner|2022-07-07|2022-07-18|4|
 |10|[Github Actions + Azure ML CLI v2 で機械学習ジョブの CD を試みる](https://qiita.com/ShuntaIto/items/222b7a5bdb6d9996515b)<br>@ShuntaIto|2022-06-09|2022-06-09|4|
-|11|[【毎日自動更新】Azure Machine Learning を使って機械学習に関するナレッジをシェアしよう LGTMランキング！](https://qiita.com/torifukukaiou/items/7194a4352af5ba780e03)<br>@torifukukaiou|2022-06-07|2026-12-10|4|
+|11|[【毎日自動更新】Azure Machine Learning を使って機械学習に関するナレッジをシェアしよう LGTMランキング！](https://qiita.com/torifukukaiou/items/7194a4352af5ba780e03)<br>@torifukukaiou|2022-06-07|2026-12-11|4|
 |12|[Azure Machine Learning に入門する方法](https://qiita.com/kexi/items/103c428dbf093335f8b9)<br>@kexi|2022-07-18|2022-07-18|3|
 |13|[Azure Machine Learning CLI v2 でハイパーパラメーターチューニングジョブを投げてみる](https://qiita.com/ShuntaIto/items/19587eb40e5509d1e26b)<br>@ShuntaIto|2022-06-08|2022-06-09|3|
 |14|[Azure Machine Learning でオンラインエンドポイントの Mirror Traffic 機能を使ってみる](https://qiita.com/aical/items/53d94d1b2be5d56d4dc3)<br>@aical|2022-07-07|2023-11-06|0|
