@@ -9,7 +9,7 @@ tags:
   - Qiita
   - ポエム
 private: false
-updated_at: '2026-11-15T23:52:44+09:00'
+updated_at: '2026-12-14T09:36:02+09:00'
 id: 52ffbb51faf8dd9a2858
 organization_url_name: fukuokaex
 slide: false
@@ -203,6 +203,12 @@ Qiitaに書き続けていて本当によかったと思います。すべての
 Qiitan のお人形さん集めが、趣味になっています。
 
 私の記憶が正しければ、正式に「完走賞」という賞名が付く前から、勝手に完走していました。
+
+![スクリーンショット 2026-12-14 9.34.51.png](https://qiita-image-store.s3.ap-northeast-1.amazonaws.com/0/131808/da04a4a5-984a-4a99-99a3-33a62de0cf3d.png)
+
+![Qiita-25のコピー.png](https://qiita-image-store.s3.ap-northeast-1.amazonaws.com/0/131808/e523732f-1a80-4f4c-a43a-ad1f18271372.png)
+
+
 
 ## おわりに
 
