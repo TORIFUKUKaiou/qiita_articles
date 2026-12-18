@@ -5,7 +5,7 @@ tags:
   - 40代駆け出しエンジニア
   - AdventCalendar2022
 private: false
-updated_at: '2026-12-16T17:20:41+09:00'
+updated_at: '2026-12-17T17:20:40+09:00'
 id: 6cbea79ccf0eea8777d2
 organization_url_name: fukuokaex
 slide: false
@@ -182,7 +182,7 @@ https://qiita.com/kaizen_nagoya/items/0f48e2a8402f40630976
 |140|[2022年の弊社Qiita記事まとめ（全69記事）](https://qiita.com/MasakiShibata/items/57c0a46e5a5adb0aa1d7)<br>@MasakiShibata|2022-12-16|2022-12-19|20|
 |141|[Qiitaにアップロードできる画像の上限、月間100MBに達した場合の対処法](https://qiita.com/Aichi_Lover/items/d5e8370790bbff7dbe70)<br>@Aichi_Lover|2022-12-15|2023-01-19|20|
 |142|[【UE5】メッシュが「アンロード済み」になった場合の対処法](https://qiita.com/Aichi_Lover/items/d14854af47ef40916160)<br>@Aichi_Lover|2022-12-15|2023-02-22|20|
-|143|[【Flutter】親要素の幅の最小値を設定した状態で、子要素が動的に変化した際に親要素の幅を可変型にする方法](https://qiita.com/deodeo_mg/items/0f64d6bb51948b8b9237)<br>@deodeo_mg|2022-12-19|2022-12-20|20|
+|143|[【Flutter】親要素の幅の最小値を設定した状態で、子要素が動的に変化した際に親要素の幅を可変型にする方法](https://qiita.com/deodeo_deondeon/items/0f64d6bb51948b8b9237)<br>@deodeo_deondeon|2022-12-19|2022-12-20|20|
 |144|[In-project Elixir support。ElixirとGleamの相互運用に期待したい](https://qiita.com/MzRyuKa/items/17b0415b92c1c63c5f28)<br>@MzRyuKa|2022-12-18|2022-12-18|20|
 |145|[岸田総理のツイートをネガポジ判定→スコアを可視化する](https://qiita.com/iwakiri0104/items/07fd4bded5a41e2b8ea2)<br>@iwakiri0104|2022-12-23|2022-12-24|20|
 |146|[Elixir Livebook で地域経済分析システム RESAS から人口構成を取得して表、グラフで可視化する](https://qiita.com/RyoWakabayashi/items/2c9d208e5055fe20f1e3)<br>@RyoWakabayashi|2022-11-15|2022-12-13|19|
@@ -192,7 +192,7 @@ https://qiita.com/kaizen_nagoya/items/0f48e2a8402f40630976
 |150|[文章を縦書きにすることをElixirで楽しむ](https://qiita.com/torifukukaiou/items/98fbc9e341da2dbc33fb)<br>@torifukukaiou|2022-10-03|2022-10-15|19|
 |151|[Elixirで気軽にErlang Term Storage(ETS)を使う](https://qiita.com/mnishiguchi/items/54846209c37d74157868)<br>@mnishiguchi|2022-09-21|2022-12-07|19|
 |152|[Xcode Command Line Toolsを何度もインストールしろといわれたら一度Xcodeを立ち上げてみるといいかもしれません](https://qiita.com/torifukukaiou/items/1b5dd6a7e5aa365c7f9d)<br>@torifukukaiou|2022-09-16|2022-09-16|19|
-|153|[闘魂Elixir ── 03. 完走賞を目指してみましょう！【自動更新記事】](https://qiita.com/torifukukaiou/items/17d55cf896c24b13350e)<br>@torifukukaiou|2022-11-26|2026-12-16|19|
+|153|[闘魂Elixir ── 03. 完走賞を目指してみましょう！【自動更新記事】](https://qiita.com/torifukukaiou/items/17d55cf896c24b13350e)<br>@torifukukaiou|2022-11-26|2026-12-17|19|
 |154|[Elixir Explorer 0.4.0 で追加された Query を使うと、データ分析が更に捗る](https://qiita.com/RyoWakabayashi/items/053296b36d8744aca9ca)<br>@RyoWakabayashi|2022-12-01|2022-12-13|19|
 |155|[【UE5】ブループリントを使用して、メッシュを回転させる](https://qiita.com/Aichi_Lover/items/94427a8b9338783abd7c)<br>@Aichi_Lover|2022-12-13|2022-12-15|19|
 |156|[ElixirのライブラリBumblebeeのStable DiffusionをM1 Macで試してみた](https://qiita.com/the_haigo/items/cbec41b5d1fd0db76ba4)<br>@the_haigo|2022-12-11|2022-12-12|19|
@@ -304,7 +304,7 @@ https://qiita.com/kaizen_nagoya/items/0f48e2a8402f40630976
 |262|[某ゲームのクリスタルっぽい表現をShaderGraphで作ってみた](https://qiita.com/gamu/items/149d72ed84026907ca40)<br>@gamu|2022-12-23|2022-12-26|15|
 |263|[私のAdvent Calendar 2022 ーー はじめたきっかけ、1月のふりかえり、今後の展望](https://qiita.com/torifukukaiou/items/891db4e40a7f6194af56)<br>@torifukukaiou|2022-02-07|2022-12-11|14|
 |264|[NervesJP #22 新年LT回(2022/01/07) レポート](https://qiita.com/torifukukaiou/items/d9f2a675c76c4962541c)<br>@torifukukaiou|2022-01-08|2022-12-02|14|
-|265|[【毎日自動更新】新人プログラマ応援 - みんなで新人を育てよう！（2022年04月） LGTMランキング！](https://qiita.com/torifukukaiou/items/18dad64ba99aa5a40f95)<br>@torifukukaiou|2022-04-03|2026-12-16|14|
+|265|[【毎日自動更新】新人プログラマ応援 - みんなで新人を育てよう！（2022年04月） LGTMランキング！](https://qiita.com/torifukukaiou/items/18dad64ba99aa5a40f95)<br>@torifukukaiou|2022-04-03|2026-12-17|14|
 |266|[Livebook で九九の表を作る（Enum版、Nx版）](https://qiita.com/RyoWakabayashi/items/76cf8cae6bd53cb78f95)<br>@RyoWakabayashi|2022-11-19|2022-11-19|14|
 |267|[Elixir Macro.Env構造体](https://qiita.com/mnishiguchi/items/deddf4836593568f4c9a)<br>@mnishiguchi|2022-11-14|2022-11-14|14|
 |268|[Elixir IExプロンプトの上に出るやつ](https://qiita.com/mnishiguchi/items/4c8f21882d7af2eb2c0e)<br>@mnishiguchi|2022-11-13|2022-12-07|14|
@@ -466,8 +466,8 @@ https://qiita.com/kaizen_nagoya/items/0f48e2a8402f40630976
 |424|[GitHubでプルリクを出したあとに、ブランチ名をGitHub上で変更したらプルリクがCloseになります](https://qiita.com/torifukukaiou/items/b182326f75d892d89f0e)<br>@torifukukaiou|2022-01-14|2022-01-19|8|
 |425|[NervesMOTD.print/1の使い方 (Elixir)](https://qiita.com/torifukukaiou/items/0bb73660f8601bd77e7d)<br>@torifukukaiou|2022-01-10|2022-01-19|8|
 |426|[Elixirで新年のごあいさつ、いろいろ](https://qiita.com/torifukukaiou/items/6995c8fceeb6ac6c0e05)<br>@torifukukaiou|2022-01-01|2022-01-19|8|
-|427|[【毎日自動更新】Go強化月間～開発する上で知っておくべき知見を共有しよう～ LGTMランキング！](https://qiita.com/torifukukaiou/items/1e2ab051ef422f040fd2)<br>@torifukukaiou|2022-08-25|2026-12-15|8|
-|428|[【毎日自動更新】エンジニア夏休み企画！～自由研究や読書感想文を発表しよう～ LGTMランキング！](https://qiita.com/torifukukaiou/items/a5cfd648b4e477a2f131)<br>@torifukukaiou|2022-08-25|2026-12-16|8|
+|427|[【毎日自動更新】Go強化月間～開発する上で知っておくべき知見を共有しよう～ LGTMランキング！](https://qiita.com/torifukukaiou/items/1e2ab051ef422f040fd2)<br>@torifukukaiou|2022-08-25|2026-12-16|8|
+|428|[【毎日自動更新】エンジニア夏休み企画！～自由研究や読書感想文を発表しよう～ LGTMランキング！](https://qiita.com/torifukukaiou/items/a5cfd648b4e477a2f131)<br>@torifukukaiou|2022-08-25|2026-12-17|8|
 |429|[Elixir/Nerves UARTでシリアルコンソール接続](https://qiita.com/mnishiguchi/items/dddbac0262bcff4dca23)<br>@mnishiguchi|2022-08-24|2022-09-14|8|
 |430|[Kernel.dbg/2でデバッグがはかどる🎉(Elixir)](https://qiita.com/torifukukaiou/items/3665a4a6e749ec7ef846)<br>@torifukukaiou|2022-08-08|2022-08-08|8|
 |431|[cd -](https://qiita.com/torifukukaiou/items/19d818577d77f91b0c17)<br>@torifukukaiou|2022-04-09|2022-04-09|8|
@@ -511,7 +511,7 @@ https://qiita.com/kaizen_nagoya/items/0f48e2a8402f40630976
 |469|[Node.js(TypeScript) からAzure AD に認証をして、ついでにGraph APIからユーザ情報を取得する](https://qiita.com/ryuichi-f/items/cefb7132c72198ac6f27)<br>@ryuichi-f|2022-11-16|2022-12-14|7|
 |470|[Amazon SESを前知識0から構築してみた](https://qiita.com/tomatoyasan/items/903b15ea2bdc9f526fe6)<br>@tomatoyasan|2022-11-14|2022-12-11|7|
 |471|[「LiveView JP#11：はじめてのLiveView…piyopiyo.ex投稿SPAを題材に」レポート](https://qiita.com/torifukukaiou/items/3c7f334d8fb012b9f13d)<br>@torifukukaiou|2022-10-26|2022-11-10|7|
-|472|[【毎日自動更新】PHP強化月間～開発する上で知っておくべき知見を共有しよう～ いいねランキング！](https://qiita.com/torifukukaiou/items/a50b97bd532cf971e867)<br>@torifukukaiou|2022-10-06|2026-12-16|7|
+|472|[【毎日自動更新】PHP強化月間～開発する上で知っておくべき知見を共有しよう～ いいねランキング！](https://qiita.com/torifukukaiou/items/a50b97bd532cf971e867)<br>@torifukukaiou|2022-10-06|2026-12-17|7|
 |473|[ElixirのMapをdeep merge](https://qiita.com/mnishiguchi/items/4b79ff507874c9005f9d)<br>@mnishiguchi|2022-09-17|2022-09-18|7|
 |474|[Namespace間で動的にPVCを共有してみた](https://qiita.com/seijitanabe/items/9f9845d74aafb4802986)<br>@seijitanabe|2022-11-30|2022-12-06|7|
 |475|[Kotestで書くデータ駆動テスト(Data Driven Testing)](https://qiita.com/JY8752/items/f0ffdc6795c57e9e9b63)<br>@JY8752|2022-11-24|2022-12-15|7|
@@ -705,9 +705,9 @@ LGTM数 7以上の意味は、「[Advent Calendar 2022 tag](https://qiita.com/ka
 |153|@y_okasuke|1|21|
 |154|@MzRyuKa|1|20|
 |155|@MasakiShibata|1|20|
-|156|@shirak|1|20|
-|157|@iwakiri0104|1|20|
-|158|@deodeo_mg|1|20|
+|156|@deodeo_deondeon|1|20|
+|157|@shirak|1|20|
+|158|@iwakiri0104|1|20|
 |159|@ssossan|1|19|
 |160|@yanagih|1|19|
 |161|@yudppp|1|19|
@@ -1012,9 +1012,9 @@ LGTM数 7以上の意味は、「[Advent Calendar 2022 tag](https://qiita.com/ka
 |128|@raptony|20|28|
 |129|@MzRyuKa|20|1|
 |130|@MasakiShibata|20|1|
-|131|@shirak|20|1|
-|132|@iwakiri0104|20|1|
-|133|@deodeo_mg|20|1|
+|131|@deodeo_deondeon|20|1|
+|132|@shirak|20|1|
+|133|@iwakiri0104|20|1|
 |134|@ssossan|19|1|
 |135|@kccs_katsuhiro_miyasaka|19|2|
 |136|@yanagih|19|1|
