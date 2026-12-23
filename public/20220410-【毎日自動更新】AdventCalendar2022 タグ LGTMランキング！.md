@@ -5,7 +5,7 @@ tags:
   - 40代駆け出しエンジニア
   - AdventCalendar2022
 private: false
-updated_at: '2026-12-22T13:20:42+09:00'
+updated_at: '2026-12-22T17:20:42+09:00'
 id: 6cbea79ccf0eea8777d2
 organization_url_name: fukuokaex
 slide: false
@@ -466,7 +466,7 @@ https://qiita.com/kaizen_nagoya/items/0f48e2a8402f40630976
 |424|[NervesMOTD.print/1の使い方 (Elixir)](https://qiita.com/torifukukaiou/items/0bb73660f8601bd77e7d)<br>@torifukukaiou|2022-01-10|2022-01-19|8|
 |425|[Elixirで新年のごあいさつ、いろいろ](https://qiita.com/torifukukaiou/items/6995c8fceeb6ac6c0e05)<br>@torifukukaiou|2022-01-01|2022-01-19|8|
 |426|[【毎日自動更新】Go強化月間～開発する上で知っておくべき知見を共有しよう～ LGTMランキング！](https://qiita.com/torifukukaiou/items/1e2ab051ef422f040fd2)<br>@torifukukaiou|2022-08-25|2026-12-21|8|
-|427|[【毎日自動更新】エンジニア夏休み企画！～自由研究や読書感想文を発表しよう～ LGTMランキング！](https://qiita.com/torifukukaiou/items/a5cfd648b4e477a2f131)<br>@torifukukaiou|2022-08-25|2026-12-21|8|
+|427|[【毎日自動更新】エンジニア夏休み企画！～自由研究や読書感想文を発表しよう～ LGTMランキング！](https://qiita.com/torifukukaiou/items/a5cfd648b4e477a2f131)<br>@torifukukaiou|2022-08-25|2026-12-22|8|
 |428|[Elixir/Nerves UARTでシリアルコンソール接続](https://qiita.com/mnishiguchi/items/dddbac0262bcff4dca23)<br>@mnishiguchi|2022-08-24|2022-09-14|8|
 |429|[Kernel.dbg/2でデバッグがはかどる🎉(Elixir)](https://qiita.com/torifukukaiou/items/3665a4a6e749ec7ef846)<br>@torifukukaiou|2022-08-08|2022-08-08|8|
 |430|[cd -](https://qiita.com/torifukukaiou/items/19d818577d77f91b0c17)<br>@torifukukaiou|2022-04-09|2022-04-09|8|
