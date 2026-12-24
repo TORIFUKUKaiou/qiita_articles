@@ -5,7 +5,7 @@ tags:
   - Qiita夏祭り2020_Qiita
   - Qiita夏祭り2020_パソナテック
 private: false
-updated_at: '2026-12-23T09:03:47+09:00'
+updated_at: '2026-12-24T09:03:54+09:00'
 id: 1edb3e961acf002478fd
 organization_url_name: fukuokaex
 slide: false
@@ -30,19 +30,19 @@ agreed_posting_campaign_term: false
 |2|[AI Agent時代のElixir ― 「何を作るか」を記述する言語へ](https://qiita.com/GeekMasahiro/items/8b4110ffda6342513e54)<br>@GeekMasahiro|2026-12-13|9|
 |3|[コマンド一発でElixirDesktopのiOS・Androidアプリを作る mobile_new を作った話](https://qiita.com/the_haigo/items/d634a31f5d70ffe11ae9)<br>@the_haigo|2026-12-11|9|
 |4|[[Elixir] Pythonに頼らずElixir/PhoenixでAIチャットを実現する](https://qiita.com/mokichi/items/45273e2be6e86281a7e8)<br>@mokichi|2026-12-11|8|
-|5|[はじめてね AtomVM(9) いごいてるSupervision TreeをMacとM5Stackの間で行き来させる](https://qiita.com/kikuyuta/items/0033b3dfdad9379666d1)<br>@kikuyuta|2026-12-21|7|
+|5|[はじめてね AtomVM(9) いごいてるSupervision TreeをMacとM5Stackの間で行き来させる](https://qiita.com/kikuyuta/items/0033b3dfdad9379666d1)<br>@kikuyuta|2026-12-23|7|
 |6|[Elixir / Phoenix でパスキー実装してみる](https://qiita.com/koyo-miyamura/items/460ba816236e84330c18)<br>@koyo-miyamura|2026-12-13|7|
 |7|[ノイマン帝国と反乱軍 ― Elixir-HLSという新たな希望](https://qiita.com/GeekMasahiro/items/918473d9eea319accae1)<br>@GeekMasahiro|2026-12-06|7|
 |8|[Livebook で Lynx と Lean による Elixir の証明を体験する（2026年11月29日時点）](https://qiita.com/RyoWakabayashi/items/afdd1433c0b7a31eb156)<br>@RyoWakabayashi|2026-12-03|7|
 |9|[【Elixir 1.20 型システム入門 #2】マップ・タプル・構造体はどこまで追えるか ―― 型注釈なしの推論を実機で確かめる](https://qiita.com/torifukukaiou/items/cc59704fecefa081136c)<br>@torifukukaiou|2026-11-23|7|
-|10|[ESP32（リアルタイム制御）× ラズパイ（Elixir）：高速SPI通信で繋ぐ堅牢な協調エッジシステム](https://qiita.com/RamTuckey/items/19c016fa98a4cdf372d5)<br>@RamTuckey|2026-12-15|6|
-|11|[【Elixir 1.20 型システム入門 #3】上の節から下の節へ型が削られる仕組み ―― 関数節・case・cond・with の絞り込みと冗長節検出を実機で確かめる](https://qiita.com/torifukukaiou/items/55e39ccb332208712f06)<br>@torifukukaiou|2026-11-23|6|
-|12|[【Elixir 1.20 型システム入門 #1】型注釈なしで警告が出る仕組み ―― 集合論的型と dynamic() を実機で確かめる](https://qiita.com/torifukukaiou/items/99fd9c95038816fe35c4)<br>@torifukukaiou|2026-11-22|6|
-|13|[XRift x AtomVM x Elixirで作るVRラジコン](https://qiita.com/t-yamanashi/items/1d8b9750656a5b8b2a5b)<br>@t-yamanashi|2026-11-20|6|
+|10|[XRift x AtomVM x Elixirで作るVRラジコン](https://qiita.com/t-yamanashi/items/1d8b9750656a5b8b2a5b)<br>@t-yamanashi|2026-11-20|7|
+|11|[ESP32（リアルタイム制御）× ラズパイ（Elixir）：高速SPI通信で繋ぐ堅牢な協調エッジシステム](https://qiita.com/RamTuckey/items/19c016fa98a4cdf372d5)<br>@RamTuckey|2026-12-15|6|
+|12|[【Elixir 1.20 型システム入門 #3】上の節から下の節へ型が削られる仕組み ―― 関数節・case・cond・with の絞り込みと冗長節検出を実機で確かめる](https://qiita.com/torifukukaiou/items/55e39ccb332208712f06)<br>@torifukukaiou|2026-11-23|6|
+|13|[【Elixir 1.20 型システム入門 #1】型注釈なしで警告が出る仕組み ―― 集合論的型と dynamic() を実機で確かめる](https://qiita.com/torifukukaiou/items/99fd9c95038816fe35c4)<br>@torifukukaiou|2026-11-22|6|
 |14|[autoracex、ついに対面開催 ―― 画面越しに何度も会った人と、はじめて会った夜](https://qiita.com/torifukukaiou/items/7f1468c5b566aa23a330)<br>@torifukukaiou|2026-12-05|6|
 |15|[2026/1/16『【名古屋】Davide BettioさんとAtomVMを囲む会』振り返り](https://qiita.com/nako_sleep_9h/items/f42ca41059fb97b2a5a4)<br>@nako_sleep_9h|2026-12-21|5|
 |16|[処理系本体に手を入れず、Phoenix LiveViewとElixir PortでPrologのWeb IDE（mosa_ide）を作った](https://qiita.com/silentmalachite/items/450f62c18e50c25cf4d5)<br>@silentmalachite|2026-12-14|5|
-|17|[ネットワーク屋が Claude Code と Elixir/OTP で、機器更新の根拠になる「長期記録」の仕組みを作っている話](https://qiita.com/CayenneRyo/items/08ccbfa6a6fcae7cf8bb)<br>@CayenneRyo|2026-12-20|5|
+|17|[ネットワーク屋が Claude Code と Elixir/OTP で、機器更新の根拠になる「長期記録」の仕組みを作っている話](https://qiita.com/CayenneRyo/items/08ccbfa6a6fcae7cf8bb)<br>@CayenneRyo|2026-12-23|5|
 |18|[【Elixir 1.20 型システム入門 #5】1.20 の現在地と 1.21 以降の展望 ―― 型注釈の位置づけ・注意点・実務の書き方を実機で確かめる](https://qiita.com/torifukukaiou/items/f34fb227fb868d177465)<br>@torifukukaiou|2026-12-05|4|
 |19|[【Elixir 1.20 型システム入門 #4】モジュール・アプリをまたぐ推論と dynamic() の境界 ―― 警告が出る場所・出ない場所を実機で確かめる](https://qiita.com/torifukukaiou/items/b4a854bf656d67792d00)<br>@torifukukaiou|2026-12-05|4|
 |20|[AoC 2025 Day 12: Christmas Tree FarmをElixirで解くことを楽しむ](https://qiita.com/torifukukaiou/items/8e94c759f5442bd493f5)<br>@torifukukaiou|2026-12-05|4|
@@ -61,33 +61,32 @@ agreed_posting_campaign_term: false
 # 新着 :hatching_chick::baby_chick::hatched_chick:
 |No|title|created_at|LGTM|
 |---|---|---|---:|
-|1|[はじめてね AtomVM(9) いごいてるSupervision TreeをMacとM5Stackの間で行き来させる](https://qiita.com/kikuyuta/items/0033b3dfdad9379666d1)<br>@kikuyuta|2026-12-21|7|
-|2|[2026/1/16『【名古屋】Davide BettioさんとAtomVMを囲む会』振り返り](https://qiita.com/nako_sleep_9h/items/f42ca41059fb97b2a5a4)<br>@nako_sleep_9h|2026-12-21|5|
-|3|[[Elixir] DBカラムの暗号化をcloak_ectoからEcto.Encryptedに移行する](https://qiita.com/mokichi/items/7c3ed71d99fa925e5866)<br>@mokichi|2026-12-22|2|
+|1|[2026/1/16『【名古屋】Davide BettioさんとAtomVMを囲む会』振り返り](https://qiita.com/nako_sleep_9h/items/f42ca41059fb97b2a5a4)<br>@nako_sleep_9h|2026-12-21|5|
+|2|[[Elixir] DBカラムの暗号化をcloak_ectoからEcto.Encryptedに移行する](https://qiita.com/mokichi/items/7c3ed71d99fa925e5866)<br>@mokichi|2026-12-22|2|
 
 
 # 直近1ヶ月
 |No|title|updated_at|LGTM|
 |---|---|---|---:|
-|1|[【毎日自動更新】湯婆婆 LGTMランキング！](https://qiita.com/torifukukaiou/items/c8361231cdc56e493245)<br>@torifukukaiou|2026-12-22|81|
-|2|[【毎日自動更新】QiitaのElixir LGTMランキング！](https://qiita.com/torifukukaiou/items/1edb3e961acf002478fd)<br>@torifukukaiou|2026-12-23|60|
-|3|[Qiitaエンジニアフェスタ2021 LGTMランキング！](https://qiita.com/torifukukaiou/items/949ff6d59ffeeec0cd51)<br>@torifukukaiou|2026-12-22|36|
-|4|[まだ愛が足りないプログラム言語](https://qiita.com/smasuda0624/items/2f4995b919c91382ae62)<br>@smasuda0624|2026-12-11|31|
-|5|[Qiita 10周年記念イベント LGTMランキング！](https://qiita.com/torifukukaiou/items/69980bf263d20eab1988)<br>@torifukukaiou|2026-12-22|22|
-|6|[闘魂Elixir ── 03. 完走賞を目指してみましょう！【自動更新記事】](https://qiita.com/torifukukaiou/items/17d55cf896c24b13350e)<br>@torifukukaiou|2026-12-23|19|
-|7|[【毎日自動更新】新人プログラマ応援 - みんなで新人を育てよう！（2022年04月） LGTMランキング！](https://qiita.com/torifukukaiou/items/18dad64ba99aa5a40f95)<br>@torifukukaiou|2026-12-22|14|
-|8|[Raspberry Pi 2 + Nerves、5年間の連続運転で不調に → microSDカード交換で復活](https://qiita.com/torifukukaiou/items/90118093a1b9d319313e)<br>@torifukukaiou|2026-12-22|12|
-|9|[【毎日自動更新】さくらのAI Engine 3,000リクエスト使い切りチャレンジ いいねランキング！](https://qiita.com/torifukukaiou/items/c4f654f0dad56e5da409)<br>@torifukukaiou|2026-12-22|12|
-|10|[【毎日自動更新】Azure AIを活用した機械学習に関する記事を投稿しよう！(2021/5/10–2021/6/9) LGTMランキング！](https://qiita.com/torifukukaiou/items/17f05aad2aff239ab6d2)<br>@torifukukaiou|2026-12-22|10|
-|11|[【毎日自動更新】マイクロソフト認定資格を取得する際の学習方法や経験談、おすすめ学習リソースなどを紹介しよう！(2021/11/11–2021/12/10) LGTMランキング！](https://qiita.com/torifukukaiou/items/5105eed1aff115b8a4ef)<br>@torifukukaiou|2026-12-23|10|
+|1|[【毎日自動更新】湯婆婆 LGTMランキング！](https://qiita.com/torifukukaiou/items/c8361231cdc56e493245)<br>@torifukukaiou|2026-12-23|81|
+|2|[【毎日自動更新】QiitaのElixir LGTMランキング！](https://qiita.com/torifukukaiou/items/1edb3e961acf002478fd)<br>@torifukukaiou|2026-12-24|60|
+|3|[Qiitaエンジニアフェスタ2021 LGTMランキング！](https://qiita.com/torifukukaiou/items/949ff6d59ffeeec0cd51)<br>@torifukukaiou|2026-12-23|36|
+|4|[まだ愛が足りないプログラム言語](https://qiita.com/smasuda0624/items/2f4995b919c91382ae62)<br>@smasuda0624|2026-12-11|33|
+|5|[Qiita 10周年記念イベント LGTMランキング！](https://qiita.com/torifukukaiou/items/69980bf263d20eab1988)<br>@torifukukaiou|2026-12-23|22|
+|6|[闘魂Elixir ── 03. 完走賞を目指してみましょう！【自動更新記事】](https://qiita.com/torifukukaiou/items/17d55cf896c24b13350e)<br>@torifukukaiou|2026-12-24|19|
+|7|[【毎日自動更新】新人プログラマ応援 - みんなで新人を育てよう！（2022年04月） LGTMランキング！](https://qiita.com/torifukukaiou/items/18dad64ba99aa5a40f95)<br>@torifukukaiou|2026-12-23|14|
+|8|[Raspberry Pi 2 + Nerves、5年間の連続運転で不調に → microSDカード交換で復活](https://qiita.com/torifukukaiou/items/90118093a1b9d319313e)<br>@torifukukaiou|2026-12-23|12|
+|9|[【毎日自動更新】さくらのAI Engine 3,000リクエスト使い切りチャレンジ いいねランキング！](https://qiita.com/torifukukaiou/items/c4f654f0dad56e5da409)<br>@torifukukaiou|2026-12-23|12|
+|10|[【毎日自動更新】Azure AIを活用した機械学習に関する記事を投稿しよう！(2021/5/10–2021/6/9) LGTMランキング！](https://qiita.com/torifukukaiou/items/17f05aad2aff239ab6d2)<br>@torifukukaiou|2026-12-23|10|
+|11|[【毎日自動更新】マイクロソフト認定資格を取得する際の学習方法や経験談、おすすめ学習リソースなどを紹介しよう！(2021/11/11–2021/12/10) LGTMランキング！](https://qiita.com/torifukukaiou/items/5105eed1aff115b8a4ef)<br>@torifukukaiou|2026-12-24|10|
 |12|[AI Agent時代のElixir ― 「何を作るか」を記述する言語へ](https://qiita.com/GeekMasahiro/items/8b4110ffda6342513e54)<br>@GeekMasahiro|2026-12-13|9|
 |13|[コマンド一発でElixirDesktopのiOS・Androidアプリを作る mobile_new を作った話](https://qiita.com/the_haigo/items/d634a31f5d70ffe11ae9)<br>@the_haigo|2026-12-11|9|
-|14|[【毎日自動更新】カフェでプログラミングしてる風（でも何もやってない） LGTMランキング！](https://qiita.com/torifukukaiou/items/b70dc5476762225cd4a2)<br>@torifukukaiou|2026-12-22|8|
-|15|[【毎日自動更新】Go強化月間～開発する上で知っておくべき知見を共有しよう～ LGTMランキング！](https://qiita.com/torifukukaiou/items/1e2ab051ef422f040fd2)<br>@torifukukaiou|2026-12-22|8|
-|16|[【毎日自動更新】エンジニア夏休み企画！～自由研究や読書感想文を発表しよう～ LGTMランキング！](https://qiita.com/torifukukaiou/items/a5cfd648b4e477a2f131)<br>@torifukukaiou|2026-12-22|8|
+|14|[【毎日自動更新】カフェでプログラミングしてる風（でも何もやってない） LGTMランキング！](https://qiita.com/torifukukaiou/items/b70dc5476762225cd4a2)<br>@torifukukaiou|2026-12-23|8|
+|15|[【毎日自動更新】Go強化月間～開発する上で知っておくべき知見を共有しよう～ LGTMランキング！](https://qiita.com/torifukukaiou/items/1e2ab051ef422f040fd2)<br>@torifukukaiou|2026-12-23|8|
+|16|[【毎日自動更新】エンジニア夏休み企画！～自由研究や読書感想文を発表しよう～ LGTMランキング！](https://qiita.com/torifukukaiou/items/a5cfd648b4e477a2f131)<br>@torifukukaiou|2026-12-23|8|
 |17|[[Elixir] Pythonに頼らずElixir/PhoenixでAIチャットを実現する](https://qiita.com/mokichi/items/45273e2be6e86281a7e8)<br>@mokichi|2026-12-11|8|
-|18|[【毎日自動更新】PHP強化月間～開発する上で知っておくべき知見を共有しよう～ いいねランキング！](https://qiita.com/torifukukaiou/items/a50b97bd532cf971e867)<br>@torifukukaiou|2026-12-23|7|
-|19|[はじめてね AtomVM(9) いごいてるSupervision TreeをMacとM5Stackの間で行き来させる](https://qiita.com/kikuyuta/items/0033b3dfdad9379666d1)<br>@kikuyuta|2026-12-21|7|
+|18|[【毎日自動更新】PHP強化月間～開発する上で知っておくべき知見を共有しよう～ いいねランキング！](https://qiita.com/torifukukaiou/items/a50b97bd532cf971e867)<br>@torifukukaiou|2026-12-24|7|
+|19|[はじめてね AtomVM(9) いごいてるSupervision TreeをMacとM5Stackの間で行き来させる](https://qiita.com/kikuyuta/items/0033b3dfdad9379666d1)<br>@kikuyuta|2026-12-23|7|
 |20|[Elixir / Phoenix でパスキー実装してみる](https://qiita.com/koyo-miyamura/items/460ba816236e84330c18)<br>@koyo-miyamura|2026-12-13|7|
 
 
